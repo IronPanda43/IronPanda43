@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi there, I'm IronPanda43 🌿
 
-<!--
-**IronPanda43/IronPanda43** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hobbyist developer · Learning in public
 
-Here are some ideas to get you started:
+### Toolbox
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- PHP, Rust & Linux, SQL & PostgreSQL, Zig, TypeScript, React & Node.js, Python, Go & Rust, Julia
+
+### Spoken languages
+
+- Speaks Spanish & Arabic
+
+### When I'm not coding
+
+- Enjoys skiing
+- Happiest with a coffee and a blank page
+
+### These days
+
+- 🔨 Building a data pipeline
+- 📚 Learning Scala and Perl
+- 🧪 Exploring databases
+
+### On my radar
+
+- APIs
+- side projects
